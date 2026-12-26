@@ -5,7 +5,7 @@ import { defineConfig } from 'astro/config'
 
 export default defineConfig({
 	site: 'https://clibuilder.github.io',
-	base: '/clibuilder/',
+	base: process.env.SITE_BASE ?? '/clibuilder/',
 	redirects: {
 		'/api/zod': '/clibuilder/api/t/',
 		'/packages/axi': '/clibuilder/guides/upgrade-to-12/#clibuilderaxi-moves-into-clibuilder'
