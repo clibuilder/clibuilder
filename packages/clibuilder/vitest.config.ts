@@ -5,6 +5,7 @@ export default defineConfig({
 	plugins: [nodeTestPreset({ includeGeneralTests: true })],
 	test: {
 		globals: true,
+		globalSetup: ['../../scripts/test-temp-dir.mjs'],
 		coverage: {
 			provider: 'istanbul',
 			reporter: ['text', 'json', 'lcov', 'clover']
