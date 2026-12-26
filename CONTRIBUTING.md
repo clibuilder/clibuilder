@@ -11,7 +11,8 @@ pnpm verify   # biome check + build + coverage + depcheck + size, then the test-
 ```
 
 CI does not read `mise.toml`: it takes node from `.node-version` and pnpm from
-`packageManager` in `package.json`. Keep the three in step.
+`packageManager` in `package.json`. Keep the three in step, and the `node-version`
+that `deploy-pages.yml` and `pr-preview.yml` pass to the shared Pages workflows.
 
 ## Poking at a real CLI
 
